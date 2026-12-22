@@ -1,0 +1,60 @@
+import type { ToolDefinition } from '../types/batch';
+
+export const TOOLS: ToolDefinition[] = [
+  {
+    id: 'image-compress',
+    title: 'Kompres Foto',
+    description: 'Kecilkan ukuran banyak foto sekaligus tanpa mengunggah ke server.',
+    category: 'image',
+    accept: 'image/jpeg,image/png,image/webp',
+    ready: true,
+  },
+  {
+    id: 'image-convert',
+    title: 'Konversi Format Foto',
+    description: 'Ubah format JPG, PNG, atau WebP secara massal dengan cepat.',
+    category: 'image',
+    accept: 'image/jpeg,image/png,image/webp',
+    ready: true,
+  },
+  {
+    id: 'pdf-merge',
+    title: 'Gabung PDF',
+    description: 'Satukan beberapa file PDF menjadi satu dokumen sesuai urutan.',
+    category: 'pdf',
+    accept: 'application/pdf',
+    ready: true,
+  },
+  {
+    id: 'pdf-split',
+    title: 'Pisah PDF',
+    description: 'Ekstrak halaman tertentu atau pisah PDF menjadi beberapa bagian.',
+    category: 'pdf',
+    accept: 'application/pdf',
+    ready: true,
+  },
+  {
+    id: 'images-to-pdf',
+    title: 'Gambar ke PDF',
+    description: 'Ubah kumpulan foto atau hasil scan menjadi satu file PDF rapi.',
+    category: 'pdf',
+    accept: 'image/jpeg,image/png,image/webp',
+    ready: true,
+  },
+  {
+    id: 'pdf-to-images',
+    title: 'PDF ke Gambar',
+    description: 'Ekspor setiap halaman PDF menjadi gambar PNG atau JPG.',
+    category: 'pdf',
+    accept: 'application/pdf',
+    ready: true,
+  },
+  {
+    id: 'batch-rename',
+    title: 'Ubah Nama Massal',
+    description: 'Tambah prefix, suffix, penomoran, atau ganti teks nama file sekaligus.',
+    category: 'utility',
+    accept: '*/*',
+    ready: true,
+  },
+];

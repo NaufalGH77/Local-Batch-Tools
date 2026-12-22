@@ -1,0 +1,17 @@
+{
+  "name": "LocalBatch — Batch Utility Tool",
+  "short_name": "LocalBatch",
+  "description": "Alat batch dokumen dan foto yang berjalan 100% secara lokal.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#5833e6",
+  "icons": [
+    {
+      "src": "/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
